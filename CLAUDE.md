@@ -29,7 +29,7 @@ This is a Next.js 16 application for a lifting diary course, built with TypeScri
 
 ### experiment/shadcn-ui Branch
 
-**CRITICAL**: This branch uses ONLY shadcn/ui components for all UI elements.
+**CRITICAL**: This branch uses ONLY shadcn/ui components for all UI elements. NO OTHER BRANCHES USE shadcn/ui components. ONLY experiment/shadcn-ui Branch uses shadcn/ui.
 
 - **UI Standards**: See `docs/ui.md` for comprehensive UI coding standards
 - **Component Library**: All UI must use components from `@/components/ui/`
