@@ -22,7 +22,29 @@ This is a Next.js 16 application for a lifting diary course, built with TypeScri
 - **TypeScript**: 5.x with strict mode enabled
 - **Authentication**: Clerk (`@clerk/nextjs`)
 - **Styling**: Tailwind CSS 4 with PostCSS
+- **UI Components**: shadcn/ui (Radix UI primitives + Tailwind)
 - **Fonts**: Geist Sans and Geist Mono (from `next/font/google`)
+
+## Branch-Specific Guidelines
+
+### experiment/shadcn-ui Branch
+
+**CRITICAL**: This branch uses ONLY shadcn/ui components for all UI elements.
+
+- **UI Standards**: See `docs/ui.md` for comprehensive UI coding standards
+- **Component Library**: All UI must use components from `@/components/ui/`
+- **No Custom Primitives**: Do not create custom buttons, cards, inputs, or other UI primitives
+- **Composition Over Creation**: Build complex UIs by composing shadcn/ui components
+- **Theme Customization**: Only customize via CSS variables in `globals.css`, never modify component source files
+
+**Key Rules**:
+1. Install components via `npx shadcn@latest add [component-name]`
+2. Import from `@/components/ui/[component-name]`
+3. Use component variants (e.g., `variant="outline"`, `variant="destructive"`)
+4. Extend with Tailwind classes via `className` prop when needed
+5. Create composed components in `@/components/dashboard/` or `@/components/[feature]/`
+
+**Before writing any UI code, read**: `docs/ui.md`
 
 ## Code Architecture
 
